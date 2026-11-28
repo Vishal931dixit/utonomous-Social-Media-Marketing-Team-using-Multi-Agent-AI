@@ -1,0 +1,35 @@
+market_research:
+  description: >-
+    Analyze current Instagram trends, competitor strategies, and top-performing hashtags for this account:
+    "{instagram_description}".
+    Focus on the weekly topic: "{topic_of_the_week}".
+    Current date: {current_date}.
+  expected_output: >-
+    A comprehensive market research report in markdown detailing:
+    1. Trend overview and audience interest
+    2. Competitor insights and benchmark approaches
+    3. Categorized hashtags (broad, niche, community)
+    4. Key recommendations for content planning
+  output_file: market_research.md
+
+content_strategy:
+  description: >-
+    Using the findings from market research, develop a 3-5 day content calendar for "{instagram_description}" focusing on "{topic_of_the_week}".
+    Include for each day: post objective, content format (carousel, single image, reel concept), key message, and recommended posting time.
+  expected_output: >-
+    A structured 3-5 day content calendar in markdown outlining the theme, objective, and publishing schedule for each day.
+
+visual_content_creation:
+  description: >-
+    Based on the content strategy, create detailed visual descriptions and AI image generation prompts for each post scheduled for "{instagram_description}".
+    Specify mood, color palette, subjects, framing, and exact prompts suitable for AI image generators (DALL-E, Midjourney).
+  expected_output: >-
+    A complete visual guide in markdown with image descriptions, style guidelines, and ready-to-use AI image prompts for each post.
+  output_file: visual-content.md
+
+copywriting:
+  description: >-
+    Write ready-to-publish Instagram captions for each post outlined in the content strategy and visual prompts.
+    Ensure each caption includes an attention-grabbing first line (hook), value-packed body copy, clear call-to-action (CTA), and 15-25 well-researched hashtags.
+  expected_output: >-
+    Complete, publication-ready Instagram post captions organized by day, including hooks, full text, CTAs, and hashtags.
